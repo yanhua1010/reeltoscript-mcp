@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.reeltoscript/reeltoscript",
+  "title": "ReelToScript",
+  "description": "Transcripts of Instagram Reels, TikTok, Facebook, YouTube and X videos: text, segments, SRT or VTT.",
+  "version": "1.0.0",
+  "websiteUrl": "https://reeltoscript.com/mcp",
+  "repository": {
+    "url": "https://github.com/yanhua1010/reeltoscript-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://reeltoscript.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "\"Bearer \" followed by your API key from https://reeltoscript.com/settings/apikeys",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

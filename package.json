@@ -1,0 +1,41 @@
+{
+  "name": "reeltoscript-mcp",
+  "version": "1.0.0",
+  "description": "MCP server & stdio bridge for ReelToScript — get transcripts from Instagram Reels, TikTok, Facebook videos & Ad Library ads, YouTube, and X in Claude and Cursor.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "reeltoscript-mcp": "./bin/reeltoscript-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://reeltoscript.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yanhua1010/reeltoscript-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "reeltoscript",
+    "transcript",
+    "instagram-reels",
+    "tiktok",
+    "facebook-ad-library",
+    "youtube",
+    "claude",
+    "cursor"
+  ]
+}
