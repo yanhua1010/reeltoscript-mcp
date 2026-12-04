@@ -1,5 +1,6 @@
 # ReelToScript MCP Server
 
+[![yanhua1010/reeltoscript-mcp MCP server](https://glama.ai/mcp/servers/yanhua1010/reeltoscript-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yanhua1010/reeltoscript-mcp)
 [![ReelToScript MCP connector](https://glama.ai/mcp/connectors/com.reeltoscript/reeltoscript/badges/score.svg)](https://glama.ai/mcp/connectors/com.reeltoscript/reeltoscript)
 
 Give Claude Code, Cursor, Claude Desktop, or any MCP client a tool to extract spoken transcripts and scripts from public short-form and social videos.
