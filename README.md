@@ -1,9 +1,12 @@
 # ReelToScript MCP Server
 
+[![ReelToScript MCP connector](https://glama.ai/mcp/connectors/com.reeltoscript/reeltoscript/badges/score.svg)](https://glama.ai/mcp/connectors/com.reeltoscript/reeltoscript)
+
 Give Claude Code, Cursor, Claude Desktop, or any MCP client a tool to extract spoken transcripts and scripts from public short-form and social videos.
 
 - **Remote endpoint (Streamable HTTP):** `https://reeltoscript.com/api/mcp`
 - **Docs & API keys:** [reeltoscript.com/mcp](https://reeltoscript.com/mcp)
+- **Glama listing & quality score:** [glama.ai/mcp/connectors/com.reeltoscript/reeltoscript](https://glama.ai/mcp/connectors/com.reeltoscript/reeltoscript)
 - **Stdio bridge:** Zero-dependency Node.js CLI included in this repo (`bin/reeltoscript-mcp.mjs`) for clients that only speak `stdio`.
 
 ## Supported Platforms
