@@ -11,6 +11,8 @@
     "bin",
     "src",
     "server.json",
+    "glama.json",
+    "Dockerfile",
     "README.md",
     "LICENSE"
   ],

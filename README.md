@@ -90,6 +90,20 @@ Or run directly via `npx` from GitHub:
 
 If you cloned the repo locally, point `command` to `node` and `args` to `/path/to/reeltoscript-mcp/bin/reeltoscript-mcp.mjs`.
 
+### Docker (stdio)
+
+```bash
+docker build -t reeltoscript-mcp .
+docker run -i --rm -e REELTOSCRIPT_API_KEY=YOUR_API_KEY reeltoscript-mcp
+```
+
+## Glama MCP Server
+
+Browse the tool schemas, check the endpoint health score, or inspect the server online via Glama:
+
+- **Glama Connector:** [glama.ai/mcp/connectors/com.reeltoscript/reeltoscript](https://glama.ai/mcp/connectors/com.reeltoscript/reeltoscript)
+- **Glama Server Directory:** [glama.ai/mcp/servers/yanhua1010/reeltoscript-mcp](https://glama.ai/mcp/servers/yanhua1010/reeltoscript-mcp)
+
 ---
 
 ## Tools Reference

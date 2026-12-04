@@ -87,13 +87,18 @@ test('returns JSON-RPC -32700 parse error for invalid JSON', async () => {
   });
 });
 
-test('handles network errors with -32000 for requests and null for notifications', async () => {
+test('handles network errors on tools/call with -32000 and returns null for notifications', async () => {
   const failingFetch = async () => {
     throw new Error('network down');
   };
 
   const reqRes = await forwardLine(
-    JSON.stringify({ jsonrpc: '2.0', id: 9, method: 'tools/list' }),
+    JSON.stringify({
+      jsonrpc: '2.0',
+      id: 9,
+      method: 'tools/call',
+      params: { name: 'get_account', arguments: {} },
+    }),
     { fetchImpl: failingFetch }
   );
   assert.deepEqual(reqRes, {
@@ -107,4 +112,31 @@ test('handles network errors with -32000 for requests and null for notifications
     { fetchImpl: failingFetch }
   );
   assert.equal(notifRes, null);
+});
+
+test('falls back to local schema for initialize and tools/list when offline', async () => {
+  const failingFetch = async () => {
+    throw new Error('offline sandbox');
+  };
+
+  const initRes = await forwardLine(
+    JSON.stringify({
+      jsonrpc: '2.0',
+      id: 1,
+      method: 'initialize',
+      params: { protocolVersion: '2025-11-25' },
+    }),
+    { fetchImpl: failingFetch }
+  );
+  assert.equal(initRes.result.protocolVersion, '2025-11-25');
+  assert.equal(initRes.result.serverInfo.name, 'reeltoscript');
+
+  const listRes = await forwardLine(
+    JSON.stringify({ jsonrpc: '2.0', id: 2, method: 'tools/list' }),
+    { fetchImpl: failingFetch }
+  );
+  assert.deepEqual(
+    listRes.result.tools.map((t) => t.name),
+    ['get_transcript', 'get_account']
+  );
 });
